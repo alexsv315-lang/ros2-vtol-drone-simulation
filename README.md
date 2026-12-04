@@ -7,6 +7,12 @@ A ROS 2 (`ament_python`) robot description and simulation package for a custom V
 | ![VTOL Drone Model](docs/gazebo_drone.png) | ![Active Rotors](docs/gazebo_rotors_motion.png) |
 | *Full Fusion 360 CAD assembly spawned in Gazebo* | *Propeller actuation via ROS 2 joint controllers* |
 
+<p align="center">
+  <img src="docs/rviz_drone.png" alt="RViz2 URDF Model" width="75%">
+  <br>
+  <em><b>RViz2 Visualization:</b> Modular Xacro/URDF model & TF coordinate frames</em>
+</p>
+
 ---
 
 ## 🎯 Project Overview & Workflow
