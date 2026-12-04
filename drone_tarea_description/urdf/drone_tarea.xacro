@@ -1,0 +1,355 @@
+<?xml version="1.0" ?>
+<robot name="drone_tarea" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find drone_tarea_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find drone_tarea_description)/urdf/drone_tarea.trans" />
+<xacro:include filename="$(find drone_tarea_description)/urdf/drone_tarea.gazebo" />
+
+<link name="base_link">
+  <inertial>
+    <origin xyz="0.08344253549411837 1.9333801643246643e-05 0.05999999999999999" rpy="0 0 0"/>
+    <mass value="122.24497054773808"/>
+    <inertia ixx="0.565209" iyy="4.105288" izz="4.37711" ixy="0.000699" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="main_wing_link_1">
+  <inertial>
+    <origin xyz="-0.09235294117647042 -1.2434497875801767e-16 0.015000000000000041" rpy="0 0 0"/>
+    <mass value="84.07349999999997"/>
+    <inertia ixx="30.238324" iyy="0.206345" izz="30.432057" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.0825 -0.0 -0.12" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/main_wing_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.0825 -0.0 -0.12" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/main_wing_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="tail_boom_link_1">
+  <inertial>
+    <origin xyz="-0.10000000000000075 3.642919299551295e-17 0.0" rpy="0 0 0"/>
+    <mass value="1.97292018645439"/>
+    <inertia ixx="0.000395" iyy="0.006774" izz="0.006774" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.25 -0.005 -0.06" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/tail_boom_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <collision>
+    <origin xyz="0.25 -0.005 -0.06" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/tail_boom_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="vertical_stabilizer_link_1">
+  <inertial>
+    <origin xyz="-0.07500000000000023 3.209238430557093e-17 0.08518080938435207" rpy="0 0 0"/>
+    <mass value="8.143116776255061"/>
+    <inertia ixx="0.047976" iyy="0.062685" izz="0.015828" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.45 -0.005 -0.06" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/vertical_stabilizer_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <collision>
+    <origin xyz="0.45 -0.005 -0.06" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/vertical_stabilizer_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="horizontal_stabilizer_link_1">
+  <inertial>
+    <origin xyz="-0.05999999999999972 -6.765421556309548e-17 1.3877787807814457e-17" rpy="0 0 0"/>
+    <mass value="10.389415734313078"/>
+    <inertia ixx="0.131647" iyy="0.013164" izz="0.143418" ixy="-0.0" iyz="-0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.6 -0.005 -0.06" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/horizontal_stabilizer_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <collision>
+    <origin xyz="0.6 -0.005 -0.06" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/horizontal_stabilizer_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="left_wing_link_1">
+  <inertial>
+    <origin xyz="-0.09249999999988431 -0.6500000000000002 -0.009026508304755404" rpy="0 0 0"/>
+    <mass value="11.969860562928336"/>
+    <inertia ixx="0.00676" iyy="0.870289" izz="0.875886" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.075 -1.1 -0.12" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/left_wing_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.075 -1.1 -0.12" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/left_wing_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="right_wing_link_1">
+  <inertial>
+    <origin xyz="-0.09249999999988437 0.6499999999999966 -0.00902650830475503" rpy="0 0 0"/>
+    <mass value="11.969860562928336"/>
+    <inertia ixx="0.00676" iyy="0.870289" izz="0.875886" ixy="-0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.075 1.1 -0.12" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/right_wing_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="white"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.075 1.1 -0.12" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/right_wing_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="front_left_propeller_link_1">
+  <inertial>
+    <origin xyz="-2.220446049250313e-16 -3.885780586188048e-16 0.0025000000000000577" rpy="0 0 0"/>
+    <mass value="0.5965999999999999"/>
+    <inertia ixx="8.1e-05" iyy="0.00718" izz="0.007259" ixy="0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.3825 -0.45 -0.135" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/front_left_propeller_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.3825 -0.45 -0.135" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/front_left_propeller_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="rear_left_propeller_link_1">
+  <inertial>
+    <origin xyz="-2.7755575615628914e-16 5.551115123125783e-17 0.002499999999999891" rpy="0 0 0"/>
+    <mass value="0.5965999999999999"/>
+    <inertia ixx="8.1e-05" iyy="0.00718" izz="0.007259" ixy="-0.0" iyz="-0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.4175 -0.45 -0.135" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/rear_left_propeller_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <collision>
+    <origin xyz="0.4175 -0.45 -0.135" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/rear_left_propeller_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="front_right_propeller_link_1">
+  <inertial>
+    <origin xyz="5.551115123125783e-17 -5.551115123125783e-17 0.002499999999999891" rpy="0 0 0"/>
+    <mass value="0.5965999999999997"/>
+    <inertia ixx="8.1e-05" iyy="0.00718" izz="0.007259" ixy="0.0" iyz="0.0" ixz="0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="-0.3825 0.45 -0.135" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/front_right_propeller_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <collision>
+    <origin xyz="-0.3825 0.45 -0.135" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/front_right_propeller_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="rear_right_propeller_link_1">
+  <inertial>
+    <origin xyz="-1.1102230246251565e-16 -2.220446049250313e-16 0.0025000000000001132" rpy="0 0 0"/>
+    <mass value="0.5965999999999999"/>
+    <inertia ixx="8.1e-05" iyy="0.00718" izz="0.007259" ixy="-0.0" iyz="0.0" ixz="-0.0"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.4175 0.45 -0.135" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/rear_right_propeller_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="black"/>
+  </visual>
+  <collision>
+    <origin xyz="0.4175 0.45 -0.135" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="file://$(find drone_tarea_description)/meshes/rear_right_propeller_link_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+
+<joint name="main_wing_joint" type="fixed">
+  <origin xyz="0.0825 0.0 0.12" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="main_wing_link_1"/>
+</joint>
+
+<joint name="tail_boom_joint" type="fixed">
+  <origin xyz="-0.25 0.005 0.06" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="tail_boom_link_1"/>
+</joint>
+
+<joint name="vertical_stabilizer_joint" type="fixed">
+  <origin xyz="-0.2 0.0 0.0" rpy="0 0 0"/>
+  <parent link="tail_boom_link_1"/>
+  <child link="vertical_stabilizer_link_1"/>
+</joint>
+
+<joint name="horizontal_stabilizer_joint" type="fixed">
+  <origin xyz="-0.15 0.0 0.0" rpy="0 0 0"/>
+  <parent link="vertical_stabilizer_link_1"/>
+  <child link="horizontal_stabilizer_link_1"/>
+</joint>
+
+<joint name="left_wing_joint" type="fixed">
+  <origin xyz="-0.0075 1.1 0.0" rpy="0 0 0"/>
+  <parent link="main_wing_link_1"/>
+  <child link="left_wing_link_1"/>
+</joint>
+
+<joint name="right_wing_joint" type="fixed">
+  <origin xyz="-0.0075 -1.1 0.0" rpy="0 0 0"/>
+  <parent link="main_wing_link_1"/>
+  <child link="right_wing_link_1"/>
+</joint>
+
+<joint name="front_left_propeller_joint" type="revolute">
+  <origin xyz="0.3075 -0.65 0.015" rpy="0 0 0"/>
+  <parent link="left_wing_link_1"/>
+  <child link="front_left_propeller_link_1"/>
+  <axis xyz="0 0 1"/>
+  <limit lower="0" upper="6.283185" effort="10" velocity="10"/>
+  <dynamics damping="0.01" friction="0.0"/>
+</joint>
+
+<joint name="rear_left_propeller_joint" type="revolute">
+  <origin xyz="-0.4925 -0.65 0.015" rpy="0 0 0"/>
+  <parent link="left_wing_link_1"/>
+  <child link="rear_left_propeller_link_1"/>
+  <axis xyz="0 0 1"/>
+  <limit lower="0" upper="6.283185" effort="10" velocity="10"/>
+  <dynamics damping="0.01" friction="0.0"/>
+</joint>
+
+<joint name="front_right_propeller_joint" type="revolute">
+  <origin xyz="0.3075 0.65 0.015" rpy="0 0 0"/>
+  <parent link="right_wing_link_1"/>
+  <child link="front_right_propeller_link_1"/>
+  <axis xyz="0 0 1"/>
+  <limit lower="0" upper="6.283185" effort="10" velocity="10"/>
+  <dynamics damping="0.01" friction="0.0"/>
+</joint>
+
+<joint name="rear_right_propeller_joint" type="revolute">
+  <origin xyz="-0.4925 0.65 0.015" rpy="0 0 0"/>
+  <parent link="right_wing_link_1"/>
+  <child link="rear_right_propeller_link_1"/>
+  <axis xyz="0 0 1"/>
+  <limit lower="0" upper="6.283185" effort="10" velocity="10"/>
+  <dynamics damping="0.01" friction="0.0"/>
+</joint>
+
+
+<ros2_control name="GazeboSystem" type="system">
+  <hardware>
+    <plugin>gazebo_ros2_control/GazeboSystem</plugin>
+  </hardware>
+
+  <joint name="front_left_propeller_joint">
+    <command_interface name="position">
+      <param name="min">0.0</param>
+      <param name="max">6.283185</param>
+    </command_interface>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+
+  <joint name="rear_left_propeller_joint">
+    <command_interface name="position">
+      <param name="min">0.0</param>
+      <param name="max">6.283185</param>
+    </command_interface>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+
+  <joint name="front_right_propeller_joint">
+    <command_interface name="position">
+      <param name="min">0.0</param>
+      <param name="max">6.283185</param>
+    </command_interface>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+
+  <joint name="rear_right_propeller_joint">
+    <command_interface name="position">
+      <param name="min">0.0</param>
+      <param name="max">6.283185</param>
+    </command_interface>
+    <state_interface name="position"/>
+    <state_interface name="velocity"/>
+  </joint>
+</ros2_control>
+
+</robot>

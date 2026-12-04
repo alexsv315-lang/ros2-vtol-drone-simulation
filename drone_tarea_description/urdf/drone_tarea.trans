@@ -1,0 +1,51 @@
+<?xml version="1.0" ?>
+<robot name="drone_tarea" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Las hélices usan VelocityJointInterface porque giran continuamente,
+       no se posicionan en un ángulo fijo como haría un brazo robótico. -->
+
+  <transmission name="front_left_propeller_joint_tran">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="front_left_propeller_joint">
+      <hardwareInterface>hardware_interface/VelocityJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="front_left_propeller_joint_actr">
+      <hardwareInterface>hardware_interface/VelocityJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+
+  <transmission name="rear_left_propeller_joint_tran">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="rear_left_propeller_joint">
+      <hardwareInterface>hardware_interface/VelocityJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="rear_left_propeller_joint_actr">
+      <hardwareInterface>hardware_interface/VelocityJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+
+  <transmission name="front_right_propeller_joint_tran">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="front_right_propeller_joint">
+      <hardwareInterface>hardware_interface/VelocityJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="front_right_propeller_joint_actr">
+      <hardwareInterface>hardware_interface/VelocityJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+
+  <transmission name="rear_right_propeller_joint_tran">
+    <type>transmission_interface/SimpleTransmission</type>
+    <joint name="rear_right_propeller_joint">
+      <hardwareInterface>hardware_interface/VelocityJointInterface</hardwareInterface>
+    </joint>
+    <actuator name="rear_right_propeller_joint_actr">
+      <hardwareInterface>hardware_interface/VelocityJointInterface</hardwareInterface>
+      <mechanicalReduction>1</mechanicalReduction>
+    </actuator>
+  </transmission>
+
+</robot>
